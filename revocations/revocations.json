@@ -1,8 +1,8 @@
 {
   "ldtt_spec": "0.1.4",
   "issuer": "LDTT",
-  "list_version": 191,
-  "issued_at": "2026-12-19T03:45:24Z",
+  "list_version": 192,
+  "issued_at": "2026-12-19T11:27:07Z",
   "revoked": [],
   "base": {
     "list_version": 13,
